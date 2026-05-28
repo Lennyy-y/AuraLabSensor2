@@ -1,0 +1,638 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		10D08A5E2FC86006001AE3B7 /* Telegraph in Frameworks */ = {isa = PBXBuildFile; productRef = 10D08A5D2FC86006001AE3B7 /* Telegraph */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		10D08A272FC85AC0001AE3B7 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 10D08A0F2FC85ABF001AE3B7 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 10D08A162FC85ABF001AE3B7;
+			remoteInfo = AuraLabSensor;
+		};
+		10D08A312FC85AC0001AE3B7 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 10D08A0F2FC85ABF001AE3B7 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 10D08A162FC85ABF001AE3B7;
+			remoteInfo = AuraLabSensor;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		10D08A172FC85ABF001AE3B7 /* AuraLabSensor.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AuraLabSensor.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		10D08A262FC85AC0001AE3B7 /* AuraLabSensorTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AuraLabSensorTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		10D08A302FC85AC0001AE3B7 /* AuraLabSensorUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AuraLabSensorUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		10D08A5B2FC85BC3001AE3B7 /* Exceptions for "AuraLabSensor" folder in "AuraLabSensor" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 10D08A162FC85ABF001AE3B7 /* AuraLabSensor */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		10D08A192FC85ABF001AE3B7 /* AuraLabSensor */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				10D08A5B2FC85BC3001AE3B7 /* Exceptions for "AuraLabSensor" folder in "AuraLabSensor" target */,
+			);
+			path = AuraLabSensor;
+			sourceTree = "<group>";
+		};
+		10D08A292FC85AC0001AE3B7 /* AuraLabSensorTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = AuraLabSensorTests;
+			sourceTree = "<group>";
+		};
+		10D08A332FC85AC0001AE3B7 /* AuraLabSensorUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = AuraLabSensorUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		10D08A142FC85ABF001AE3B7 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				10D08A5E2FC86006001AE3B7 /* Telegraph in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		10D08A232FC85AC0001AE3B7 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		10D08A2D2FC85AC0001AE3B7 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		10D08A0E2FC85ABF001AE3B7 = {
+			isa = PBXGroup;
+			children = (
+				10D08A192FC85ABF001AE3B7 /* AuraLabSensor */,
+				10D08A292FC85AC0001AE3B7 /* AuraLabSensorTests */,
+				10D08A332FC85AC0001AE3B7 /* AuraLabSensorUITests */,
+				10D08A5C2FC86006001AE3B7 /* Frameworks */,
+				10D08A182FC85ABF001AE3B7 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		10D08A182FC85ABF001AE3B7 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				10D08A172FC85ABF001AE3B7 /* AuraLabSensor.app */,
+				10D08A262FC85AC0001AE3B7 /* AuraLabSensorTests.xctest */,
+				10D08A302FC85AC0001AE3B7 /* AuraLabSensorUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		10D08A5C2FC86006001AE3B7 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		10D08A162FC85ABF001AE3B7 /* AuraLabSensor */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 10D08A3A2FC85AC0001AE3B7 /* Build configuration list for PBXNativeTarget "AuraLabSensor" */;
+			buildPhases = (
+				10D08A132FC85ABF001AE3B7 /* Sources */,
+				10D08A142FC85ABF001AE3B7 /* Frameworks */,
+				10D08A152FC85ABF001AE3B7 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				10D08A192FC85ABF001AE3B7 /* AuraLabSensor */,
+			);
+			name = AuraLabSensor;
+			packageProductDependencies = (
+				10D08A5D2FC86006001AE3B7 /* Telegraph */,
+			);
+			productName = AuraLabSensor;
+			productReference = 10D08A172FC85ABF001AE3B7 /* AuraLabSensor.app */;
+			productType = "com.apple.product-type.application";
+		};
+		10D08A252FC85AC0001AE3B7 /* AuraLabSensorTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 10D08A3D2FC85AC0001AE3B7 /* Build configuration list for PBXNativeTarget "AuraLabSensorTests" */;
+			buildPhases = (
+				10D08A222FC85AC0001AE3B7 /* Sources */,
+				10D08A232FC85AC0001AE3B7 /* Frameworks */,
+				10D08A242FC85AC0001AE3B7 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				10D08A282FC85AC0001AE3B7 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				10D08A292FC85AC0001AE3B7 /* AuraLabSensorTests */,
+			);
+			name = AuraLabSensorTests;
+			packageProductDependencies = (
+			);
+			productName = AuraLabSensorTests;
+			productReference = 10D08A262FC85AC0001AE3B7 /* AuraLabSensorTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		10D08A2F2FC85AC0001AE3B7 /* AuraLabSensorUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 10D08A402FC85AC0001AE3B7 /* Build configuration list for PBXNativeTarget "AuraLabSensorUITests" */;
+			buildPhases = (
+				10D08A2C2FC85AC0001AE3B7 /* Sources */,
+				10D08A2D2FC85AC0001AE3B7 /* Frameworks */,
+				10D08A2E2FC85AC0001AE3B7 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				10D08A322FC85AC0001AE3B7 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				10D08A332FC85AC0001AE3B7 /* AuraLabSensorUITests */,
+			);
+			name = AuraLabSensorUITests;
+			packageProductDependencies = (
+			);
+			productName = AuraLabSensorUITests;
+			productReference = 10D08A302FC85AC0001AE3B7 /* AuraLabSensorUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		10D08A0F2FC85ABF001AE3B7 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2650;
+				LastUpgradeCheck = 2650;
+				TargetAttributes = {
+					10D08A162FC85ABF001AE3B7 = {
+						CreatedOnToolsVersion = 26.5;
+					};
+					10D08A252FC85AC0001AE3B7 = {
+						CreatedOnToolsVersion = 26.5;
+						TestTargetID = 10D08A162FC85ABF001AE3B7;
+					};
+					10D08A2F2FC85AC0001AE3B7 = {
+						CreatedOnToolsVersion = 26.5;
+						TestTargetID = 10D08A162FC85ABF001AE3B7;
+					};
+				};
+			};
+			buildConfigurationList = 10D08A122FC85ABF001AE3B7 /* Build configuration list for PBXProject "AuraLabSensor" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 10D08A0E2FC85ABF001AE3B7;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				10D08A592FC85B93001AE3B7 /* XCRemoteSwiftPackageReference "Telegraph" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 10D08A182FC85ABF001AE3B7 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				10D08A162FC85ABF001AE3B7 /* AuraLabSensor */,
+				10D08A252FC85AC0001AE3B7 /* AuraLabSensorTests */,
+				10D08A2F2FC85AC0001AE3B7 /* AuraLabSensorUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		10D08A152FC85ABF001AE3B7 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		10D08A242FC85AC0001AE3B7 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		10D08A2E2FC85AC0001AE3B7 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		10D08A132FC85ABF001AE3B7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		10D08A222FC85AC0001AE3B7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		10D08A2C2FC85AC0001AE3B7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		10D08A282FC85AC0001AE3B7 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 10D08A162FC85ABF001AE3B7 /* AuraLabSensor */;
+			targetProxy = 10D08A272FC85AC0001AE3B7 /* PBXContainerItemProxy */;
+		};
+		10D08A322FC85AC0001AE3B7 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 10D08A162FC85ABF001AE3B7 /* AuraLabSensor */;
+			targetProxy = 10D08A312FC85AC0001AE3B7 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		10D08A382FC85AC0001AE3B7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = MCFRP32UWT;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		10D08A392FC85AC0001AE3B7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = MCFRP32UWT;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		10D08A3B2FC85AC0001AE3B7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = MCFRP32UWT;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = AuraLabSensor/Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "";
+				INFOPLIST_KEY_NSCameraUsageDescription = "For streaming video to unity";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Lenny.AuraLabSensor;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		10D08A3C2FC85AC0001AE3B7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = MCFRP32UWT;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = AuraLabSensor/Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "";
+				INFOPLIST_KEY_NSCameraUsageDescription = "For streaming video to unity";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Lenny.AuraLabSensor;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		10D08A3E2FC85AC0001AE3B7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = MCFRP32UWT;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Lenny.AuraLabSensorTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/AuraLabSensor.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/AuraLabSensor";
+			};
+			name = Debug;
+		};
+		10D08A3F2FC85AC0001AE3B7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = MCFRP32UWT;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Lenny.AuraLabSensorTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/AuraLabSensor.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/AuraLabSensor";
+			};
+			name = Release;
+		};
+		10D08A412FC85AC0001AE3B7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = MCFRP32UWT;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Lenny.AuraLabSensorUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = AuraLabSensor;
+			};
+			name = Debug;
+		};
+		10D08A422FC85AC0001AE3B7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = MCFRP32UWT;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Lenny.AuraLabSensorUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = AuraLabSensor;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		10D08A122FC85ABF001AE3B7 /* Build configuration list for PBXProject "AuraLabSensor" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				10D08A382FC85AC0001AE3B7 /* Debug */,
+				10D08A392FC85AC0001AE3B7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		10D08A3A2FC85AC0001AE3B7 /* Build configuration list for PBXNativeTarget "AuraLabSensor" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				10D08A3B2FC85AC0001AE3B7 /* Debug */,
+				10D08A3C2FC85AC0001AE3B7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		10D08A3D2FC85AC0001AE3B7 /* Build configuration list for PBXNativeTarget "AuraLabSensorTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				10D08A3E2FC85AC0001AE3B7 /* Debug */,
+				10D08A3F2FC85AC0001AE3B7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		10D08A402FC85AC0001AE3B7 /* Build configuration list for PBXNativeTarget "AuraLabSensorUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				10D08A412FC85AC0001AE3B7 /* Debug */,
+				10D08A422FC85AC0001AE3B7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		10D08A592FC85B93001AE3B7 /* XCRemoteSwiftPackageReference "Telegraph" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Building42/Telegraph";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 0.40.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		10D08A5D2FC86006001AE3B7 /* Telegraph */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 10D08A592FC85B93001AE3B7 /* XCRemoteSwiftPackageReference "Telegraph" */;
+			productName = Telegraph;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 10D08A0F2FC85ABF001AE3B7 /* Project object */;
+}
