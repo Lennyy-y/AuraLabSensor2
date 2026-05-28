@@ -1,77 +1,119 @@
 import SwiftUI
 import Combine
 
-final class Settings: ObservableObject {
-    static let shared = Settings()
-    private let defaults = UserDefaults.standard
-
-    @Published var mjpegPort: Int {
-        didSet { defaults.set(mjpegPort, forKey: "mjpegPort") }
-    }
-    @Published var wsPort: Int {
-        didSet { defaults.set(wsPort, forKey: "wsPort") }
-    }
-    @Published var jpegQuality: Double {
-        didSet { defaults.set(jpegQuality, forKey: "jpegQuality") }
-    }
-
-    private init() {
-        mjpegPort   = (defaults.object(forKey: "mjpegPort")   as? Int)    ?? 8080
-        wsPort      = (defaults.object(forKey: "wsPort")      as? Int)    ?? 8081
-        jpegQuality = (defaults.object(forKey: "jpegQuality") as? Double) ?? 0.6
-    }
-}
-
 struct SettingsView: View {
     @ObservedObject private var settings = Settings.shared
     @Environment(\.dismiss) private var dismiss
 
     var body: some View {
         NavigationStack {
-            Form {
-                Section("Server ports") {
-                    Stepper("MJPEG port: \(settings.mjpegPort)",
-                            value: $settings.mjpegPort, in: 1024...65535)
-                    Stepper("WebSocket port: \(settings.wsPort)",
-                            value: $settings.wsPort, in: 1024...65535)
-                }
-                Section("Encoding") {
-                    VStack(alignment: .leading) {
-                        Text("JPEG quality: \(String(format: "%.2f", settings.jpegQuality))")
-                        Slider(value: $settings.jpegQuality, in: 0.3...0.95)
+            ZStack {
+                // Background Styling matching Dashboard
+                Color(red: 0.06, green: 0.08, blue: 0.12)
+                    .ignoresSafeArea()
+
+                Form {
+                    Section {
+                        HStack {
+                            Image(systemName: "wifi.router.fill")
+                                .foregroundColor(.blue)
+                            Stepper("MJPEG port: \(settings.mjpegPort)",
+                                    value: $settings.mjpegPort, in: 1024...65535)
+                        }
+                        
+                        HStack {
+                            Image(systemName: "network")
+                                .foregroundColor(.purple)
+                            Stepper("WebSocket port: \(settings.wsPort)",
+                                    value: $settings.wsPort, in: 1024...65535)
+                        }
+                    } header: {
+                        Text("Server Network Configuration")
+                            .foregroundColor(.white.opacity(0.6))
                     }
+                    .listRowBackground(Color.white.opacity(0.04))
+                    .foregroundColor(.white)
+
+                    Section {
+                        HStack {
+                            Image(systemName: "gauge.with.needle.fill")
+                                .foregroundColor(.orange)
+                            Stepper("Target FPS: \(settings.targetFPS) Hz",
+                                    value: $settings.targetFPS, in: 10...60, step: 5)
+                        }
+                        
+                        VStack(alignment: .leading, spacing: 8) {
+                            HStack {
+                                Image(systemName: "photo.fill")
+                                    .foregroundColor(.green)
+                                Text("JPEG quality: \(Int(settings.jpegQuality * 100))%")
+                            }
+                            Slider(value: $settings.jpegQuality, in: 0.15...0.95)
+                                .tint(.green)
+                        }
+                        .padding(.vertical, 4)
+
+                        Toggle(isOn: $settings.useFullHD) {
+                            HStack {
+                                Image(systemName: "arrow.up.right.and.arrow.down.left.rectangle")
+                                    .foregroundColor(.cyan)
+                                VStack(alignment: .leading, spacing: 2) {
+                                    Text("Prefer Full HD (1080p)")
+                                    Text("Fallback to 720p if unsupported").font(.caption2).foregroundColor(.white.opacity(0.4))
+                                }
+                            }
+                        }
+                        .tint(.cyan)
+                    } header: {
+                        Text("Capture & Stream Quality")
+                            .foregroundColor(.white.opacity(0.6))
+                    }
+                    .listRowBackground(Color.white.opacity(0.04))
+                    .foregroundColor(.white)
+
+
+                    Section {
+                        Text(NetworkInfo.allInterfacesDescription())
+                            .font(.system(.caption, design: .monospaced))
+                            .foregroundColor(.cyan)
+                            .textSelection(.enabled)
+                            .lineSpacing(4)
+                    } header: {
+                        Text("Device Network Routing Interfaces")
+                            .foregroundColor(.white.opacity(0.6))
+                    }
+                    .listRowBackground(Color.white.opacity(0.02))
                 }
-                Section("Network — all IPv4 interfaces") {
-                    Text(NetworkInfo.allInterfacesDescription())
-                        .font(.system(.body, design: .monospaced))
-                        .textSelection(.enabled)
-                }
+                .scrollContentBackground(.hidden)
             }
-            .navigationTitle("Settings")
+            .navigationTitle("Parameters")
+            .navigationBarTitleDisplayMode(.inline)
             .toolbar {
                 ToolbarItem(placement: .topBarTrailing) {
-                    Button("Done") { dismiss() }
+                    Button("Save") { dismiss() }
+                        .fontWeight(.semibold)
+                        .foregroundColor(.blue)
                 }
             }
+            .preferredColorScheme(.dark)
         }
     }
 }
 
+// MARK: - Network Diagnostic Utility
+
 enum NetworkInfo {
-    /// Returns a short string suitable for the title overlay: the best LAN IPv4 we found,
-    /// or "—" if none. Picks a non-loopback, non-link-local Wi-Fi/USB address first; if
-    /// only link-local is available (e.g. USB-tethered to a Mac with no LAN), returns that.
+    /// Returns the active LAN IP interface address or placeholder
     static func currentLANAddress() -> String? {
         let addrs = allIPv4Addresses()
         if let r = addrs.first(where: { !$0.address.hasPrefix("169.254.") }) { return r.address }
         return addrs.first?.address
     }
 
-    /// Multi-line "iface: ip" list of every IPv4 address on the device. Useful in the
-    /// Settings screen when the user is trying to figure out which one Unity should hit.
+    /// List of all current interface mappings
     static func allInterfacesDescription() -> String {
         let addrs = allIPv4Addresses()
-        if addrs.isEmpty { return "no IPv4 interfaces found" }
+        if addrs.isEmpty { return "no IPv4 interfaces detected" }
         return addrs.map { "\($0.iface): \($0.address)" }.joined(separator: "\n")
     }
 

@@ -1,0 +1,21 @@
+{
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  },
+  "properties" : {
+    "content" : "trackingData.cv3dmap",
+    "rotation" : [
+      0,
+      0.99999994039535522,
+      0,
+      -0.70471853017807007
+    ],
+    "translation" : [
+      0.00099596381187438965,
+      0.008007436990737915,
+      -0.0039286613464355469
+    ],
+    "version" : 1
+  }
+}

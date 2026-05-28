@@ -2,7 +2,13 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
-	<key>nscameraUsageDescription</key>
-	<string></string>
+	<key>NSCameraUsageDescription</key>
+	<string>AuraLab needs the camera to track the board and your finger.</string>
+	<key>NSLocalNetworkUsageDescription</key>
+	<string>AuraLab streams video and telemetry to the desktop client over the local network.</string>
+	<key>UISupportedInterfaceOrientations</key>
+	<array>
+		<string>UIInterfaceOrientationLandscapeRight</string>
+	</array>
 </dict>
 </plist>
