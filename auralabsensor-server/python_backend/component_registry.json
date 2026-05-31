@@ -1,0 +1,79 @@
+{
+  "USB_DP": {
+    "aliases": ["USB D+", "USB_D+", "usb_dp", "D+"],
+    "subsystem": "USB",
+    "manual_search_terms": ["USB differential pair", "USB data line", "USB_DP"],
+    "pronunciation": "U S B D plus",
+    "board_models": ["raspberry_pi_3_b_plus", "raspberry_pi_4"]
+  },
+  "GPIO17": {
+    "aliases": ["GPIO 17", "gpio17", "pin 17"],
+    "subsystem": "GPIO",
+    "manual_search_terms": ["GPIO17", "general purpose input output", "BCM17"],
+    "pronunciation": "G P I O seventeen",
+    "board_models": ["raspberry_pi_3_b_plus"]
+  },
+  "HDMI_PORT": {
+    "aliases": ["HDMI", "hdmi port", "hdmi_port"],
+    "subsystem": "HDMI",
+    "manual_search_terms": ["HDMI interface", "HDMI output", "display"],
+    "pronunciation": "H D M I port",
+    "board_models": ["raspberry_pi_3_b_plus", "raspberry_pi_4"]
+  },
+  "ETHERNET": {
+    "aliases": ["RJ45", "eth port", "ethernet jack"],
+    "subsystem": "ETHERNET",
+    "manual_search_terms": ["Ethernet", "LAN", "network port"],
+    "pronunciation": "ethernet",
+    "board_models": ["raspberry_pi_3_b_plus"]
+  },
+  "SDA1": {
+    "aliases": ["SDA", "I2C data", "sda1"],
+    "subsystem": "I2C",
+    "manual_search_terms": ["I2C SDA", "serial data line", "SDA1"],
+    "pronunciation": "S D A one",
+    "board_models": ["raspberry_pi_3_b_plus"]
+  },
+  "SCL1": {
+    "aliases": ["SCL", "I2C clock", "scl1"],
+    "subsystem": "I2C",
+    "manual_search_terms": ["I2C SCL", "serial clock line", "SCL1"],
+    "pronunciation": "S C L one",
+    "board_models": ["raspberry_pi_3_b_plus"]
+  },
+  "SPI0_MOSI": {
+    "aliases": ["MOSI", "spi mosi", "SPI0 MOSI"],
+    "subsystem": "SPI",
+    "manual_search_terms": ["SPI MOSI", "master out slave in", "SPI0"],
+    "pronunciation": "S P I zero M O S I",
+    "board_models": ["raspberry_pi_3_b_plus"]
+  },
+  "UART_TXD": {
+    "aliases": ["TXD", "uart tx", "serial transmit"],
+    "subsystem": "UART",
+    "manual_search_terms": ["UART transmit", "TXD", "serial TX"],
+    "pronunciation": "U A R T transmit",
+    "board_models": ["raspberry_pi_3_b_plus"]
+  },
+  "5V_PWR": {
+    "aliases": ["5V", "5 volt", "5v power", "5V power"],
+    "subsystem": "POWER",
+    "manual_search_terms": ["5V power", "power rail", "500mA"],
+    "pronunciation": "five volt power",
+    "board_models": ["raspberry_pi_3_b_plus", "raspberry_pi_4"]
+  },
+  "GND": {
+    "aliases": ["ground", "gnd pin", "common ground"],
+    "subsystem": "POWER",
+    "manual_search_terms": ["ground pin", "GND", "common ground reference"],
+    "pronunciation": "ground",
+    "board_models": ["raspberry_pi_3_b_plus", "raspberry_pi_4"]
+  },
+  "USB_DM": {
+    "aliases": ["USB D-", "USB_D-", "usb_dm", "D-"],
+    "subsystem": "USB",
+    "manual_search_terms": ["USB differential pair", "USB data minus", "USB_DM"],
+    "pronunciation": "U S B D minus",
+    "board_models": ["raspberry_pi_3_b_plus", "raspberry_pi_4"]
+  }
+}
