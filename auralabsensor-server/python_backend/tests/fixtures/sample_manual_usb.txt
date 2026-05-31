@@ -1,0 +1,25 @@
+USB Interface — Raspberry Pi 3 B+
+
+The USB_DP line is the USB data positive differential pair conductor on the board.
+USB_DP carries the positive leg of the high-speed USB 2.0 differential signaling pair
+alongside USB_DM. Designers should maintain controlled impedance and short traces.
+
+GPIO17 is a general purpose input output pin mapped to BCM17 on the 40-pin header.
+GPIO17 can be configured as digital output or input in software.
+
+The HDMI_PORT provides digital audio and video output to displays.
+
+ETHERNET connects through the RJ45 jack for wired LAN connectivity.
+
+I2C bus SDA1 is the serial data line for I2C peripherals on bus 1.
+SCL1 is the I2C serial clock line paired with SDA1.
+
+SPI0_MOSI is the master-out slave-in line for SPI bus zero.
+
+UART_TXD is the UART transmit line for serial console and peripherals.
+
+The 5V_PWR rail supplies five volt power from the USB input or GPIO header.
+Do not exceed recommended current draw without an adequate power supply.
+
+GND pins provide common ground reference. Multiple GND pins are connected internally
+on the Raspberry Pi 3 B+ PCB for convenient routing.
