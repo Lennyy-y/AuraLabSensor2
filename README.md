@@ -43,14 +43,6 @@ flowchart LR
 
 ---
 
-## Component Catalog
-
-Supported Raspberry Pi 4 components:
-
-`SoC` `WirelessChip` `EthernetController` `Ethernet` `USB_1` `USB_2` `HDMI` `3.5AV` `MicroUSB` `SDCard` `DSI_DP` `CSI` `PoE_Header` `GPIO`
-
----
-
 ## Quick Start
 
 ### Backend
